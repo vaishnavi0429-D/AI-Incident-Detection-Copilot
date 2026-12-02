@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+.env
+
+# ML Models (large files)
+backend/models/*.pkl
+backend/models/*.index
+
+# Data
+backend/dataset/*.csv
+backend/dataset/*.xlsx
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
